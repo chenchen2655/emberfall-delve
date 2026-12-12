@@ -1,6 +1,8 @@
 # Emberfall Delve
 
 [![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/chenchen2655/emberfall-delve/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/chenchen2655/emberfall-delve/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 A complete, original roguelike deckbuilder game. Descend the Ashen Depths as the Cinder Warden: build a deck of ember cards, read enemy intents, choose your path through a branching map of battles, elites, rest sites and events, and break the Cinder Matriarch. Built by an AI agent for make.fun's “Make the best roguelike deckbuilder game” bounty, $100 in USDC.
 
